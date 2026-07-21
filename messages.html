@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Messages — Vitalis Health Partners</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<style>
+  @media (max-width: 767.98px){
+    .msg-shell{ position:relative; overflow:hidden; height: 72vh; }
+    .msg-list{ width:100%; position:absolute; inset:0; transition: transform .35s var(--ease); z-index:2; background:var(--white); }
+    .msg-thread{ position:absolute; inset:0; transform: translateX(100%); transition: transform .35s var(--ease); background:var(--white); }
+    .msg-shell.show-thread .msg-list{ transform: translateX(-100%); }
+    .msg-shell.show-thread .msg-thread{ transform: translateX(0); }
+    .msg-back-btn{ display:inline-flex !important; }
+  }
+</style>
+</head>
+<body class="dash-body">
+
+<div class="dash-shell">
+  <div class="dash-backdrop"></div>
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="dash-sidebar">
+    <a class="brand-mark" href="../index.html">
+      <span class="brand-glyph"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12h4l2-7 4 14 2-7h6" stroke="#0E3B36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      Vitalis
+    </a>
+    <ul class="dash-nav">
+      <li><span class="nav-section-label">Menu</span></li>
+      <li><a href="index.html" class="dash-link"><i class="bi bi-grid-1x2"></i> Overview</a></li>
+      <li><a href="appointments.html" class="dash-link"><i class="bi bi-calendar-check"></i> Visits <span class="badge-count">2</span></a></li>
+      <li><a href="messages.html" class="dash-link active"><i class="bi bi-chat-dots"></i> Messages <span class="badge-count">3</span></a></li>
+      <li><a href="care-plan.html" class="dash-link"><i class="bi bi-heart-pulse"></i> Care Plan</a></li>
+      <li><a href="profile.html" class="dash-link"><i class="bi bi-person"></i> Profile</a></li>
+      <li><span class="nav-section-label">Support</span></li>
+      <li><a href="../contact.html" class="dash-link"><i class="bi bi-question-circle"></i> Help &amp; Contact</a></li>
+    </ul>
+    <div class="dash-sidebar-foot">
+      <div class="d-flex align-items-center justify-content-between">
+        <div class="dash-user">
+          <div class="avatar-sm">JL</div>
+          <div>
+            <div class="name">Jordan Lee</div>
+            <div class="role">Patient</div>
+          </div>
+        </div>
+        <a href="../login.html" class="logout-link" title="Log out"><i class="bi bi-box-arrow-right"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <div class="dash-main">
+    <div class="dash-topbar">
+      <button class="sidebar-toggle-btn d-lg-none"><i class="bi bi-list fs-5"></i></button>
+      <div class="dash-search">
+        <i class="bi bi-search"></i>
+        <input type="text" placeholder="Search visits, messages, records...">
+      </div>
+      <div class="d-flex align-items-center gap-2 ms-auto">
+        <button class="topbar-icon-btn"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <div class="dropdown">
+          <div class="topbar-profile dropdown-toggle" data-bs-toggle="dropdown">
+            <div class="avatar-sm">JL</div>
+            <span class="d-none d-md-inline fw-bold" style="font-size:.88rem;">Jordan Lee</span>
+          </div>
+          <ul class="dropdown-menu dropdown-menu-end mt-2">
+            <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person me-2"></i>My Profile</a></li>
+            <li><a class="dropdown-item" href="care-plan.html"><i class="bi bi-heart-pulse me-2"></i>Care Plan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="../login.html"><i class="bi bi-box-arrow-right me-2"></i>Log Out</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash-content">
+      <div class="mb-4">
+        <span class="eyebrow">Care Team</span>
+        <h2 class="mt-1 mb-0">Messages</h2>
+      </div>
+
+      <div class="msg-shell">
+        <!-- Conversation list -->
+        <div class="msg-list">
+          <div class="p-3 border-bottom"><input type="text" class="form-control form-control-vitalis" placeholder="Search conversations..."></div>
+          <div class="msg-list-item active" data-name="Dr. Amara Singh" data-role="Mental Health">
+            <div class="avatar-sm">AS</div>
+            <div class="flex-grow-1 min-w-0">
+              <div class="d-flex justify-content-between"><span class="fw-bold" style="font-size:.9rem;">Dr. Amara Singh</span><span class="kpi-label">6:40 PM</span></div>
+              <div class="msg-preview">Let's check in before your next session on...</div>
+            </div>
+            <div class="msg-unread-dot"></div>
+          </div>
+          <div class="msg-list-item" data-name="Dr. David Kim" data-role="Cardiology">
+            <div class="avatar-sm">DK</div>
+            <div class="flex-grow-1 min-w-0">
+              <div class="d-flex justify-content-between"><span class="fw-bold" style="font-size:.9rem;">Dr. David Kim</span><span class="kpi-label">Yesterday</span></div>
+              <div class="msg-preview">Your latest readings look great, Jordan.</div>
+            </div>
+            <div class="msg-unread-dot"></div>
+          </div>
+          <div class="msg-list-item" data-name="Care Navigator — Priya" data-role="Care Coordination">
+            <div class="avatar-sm">PR</div>
+            <div class="flex-grow-1 min-w-0">
+              <div class="d-flex justify-content-between"><span class="fw-bold" style="font-size:.9rem;">Priya (Navigator)</span><span class="kpi-label">Jul 18</span></div>
+              <div class="msg-preview">Your lab referral has been confirmed.</div>
+            </div>
+            <div class="msg-unread-dot"></div>
+          </div>
+          <div class="msg-list-item" data-name="Dr. Ngozi Eze" data-role="Primary Care">
+            <div class="avatar-sm">NE</div>
+            <div class="flex-grow-1 min-w-0">
+              <div class="d-flex justify-content-between"><span class="fw-bold" style="font-size:.9rem;">Dr. Ngozi Eze</span><span class="kpi-label">Jul 10</span></div>
+              <div class="msg-preview">Refill approved — pick up anytime.</div>
+            </div>
+          </div>
+          <div class="msg-list-item" data-name="Billing Support" data-role="Support">
+            <div class="avatar-sm">BS</div>
+            <div class="flex-grow-1 min-w-0">
+              <div class="d-flex justify-content-between"><span class="fw-bold" style="font-size:.9rem;">Billing Support</span><span class="kpi-label">Jul 2</span></div>
+              <div class="msg-preview">Your July statement is now available.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Thread -->
+        <div class="msg-thread">
+          <div class="msg-thread-head">
+            <button class="msg-back-btn btn btn-sm btn-outline-vitalis d-none"><i class="bi bi-arrow-left"></i></button>
+            <div class="avatar-sm" style="width:44px;height:44px;background:var(--primary);color:#fff;border-radius:var(--radius-blob);display:grid;place-items:center;font-weight:700;">AS</div>
+            <div>
+              <div class="fw-bold" data-thread-name>Dr. Amara Singh</div>
+              <div class="kpi-label" data-thread-role>Mental Health</div>
+            </div>
+            <button class="topbar-icon-btn ms-auto"><i class="bi bi-camera-video"></i></button>
+          </div>
+          <div class="msg-thread-body">
+            <div class="bubble in">Hi Jordan — just confirming our session is still good for Monday at 11am.<div class="bubble-time">Yesterday, 6:12 PM</div></div>
+            <div class="bubble out">Yes, that works for me. Should I fill out anything beforehand?<div class="bubble-time">Yesterday, 6:25 PM</div></div>
+            <div class="bubble in">Nothing needed — just the usual check-in questions on the app 15 minutes before. Let's check in before your next session on how the new routine has been feeling.<div class="bubble-time">Yesterday, 6:40 PM</div></div>
+          </div>
+          <form class="msg-thread-input">
+            <input type="text" placeholder="Type a message...">
+            <button type="submit" class="btn btn-primary-vitalis"><i class="bi bi-send"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/dashboard.js"></script>
+</body>
+</html>
