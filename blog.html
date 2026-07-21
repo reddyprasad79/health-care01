@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Vitalis Health Partners</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-vitalis fixed-top">
+  <div class="container">
+    <a class="brand-mark" href="index.html">
+      <span class="brand-glyph"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12h4l2-7 4 14 2-7h6" stroke="#FAF7F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      Vitalis
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#vitalisNav">
+      <i class="bi bi-list fs-2" style="color:var(--primary)"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="vitalisNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link nav-link-vitalis" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-vitalis" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-vitalis active" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-vitalis" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta mt-3 mt-lg-0">
+        <a href="login.html" class="btn btn-outline-vitalis btn-sm">Log In</a>
+        <a href="signup.html" class="btn btn-primary-vitalis btn-sm">Get Started</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ PAGE HEADER ============ -->
+<header class="page-header">
+  <span class="hero-blob b1"></span>
+  <span class="hero-blob b2"></span>
+  <div class="container position-relative" style="z-index:2;">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-8" data-aos="fade-up">
+        <span class="eyebrow justify-content-center">The Journal</span>
+        <h1 class="hero-title mt-2" style="font-size:clamp(2.1rem,4vw,3rem);">Notes on modern, connected care</h1>
+        <p class="lead-copy mx-auto" style="max-width:600px;">Research, product updates, and stories from the clinics and patients building the future of care with us.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ FEATURED POST ============ -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="row align-items-center g-4 blog-card mx-0" data-aos="fade-up" style="padding:0;">
+      <div class="col-lg-6 p-0">
+        <div class="blog-thumb" style="height:320px; border-radius:var(--radius-lg) 0 0 var(--radius-lg);">
+          <svg viewBox="0 0 400 320"><path d="M0,220 C90,140 160,260 240,180 C300,120 360,200 400,150 L400,320 L0,320 Z" fill="rgba(255,255,255,.14)"/><circle cx="330" cy="70" r="70" fill="rgba(255,255,255,.1)"/></svg>
+        </div>
+      </div>
+      <div class="col-lg-6 p-4 p-lg-5">
+        <span class="blog-tag">Featured · Telehealth</span>
+        <h3 class="mt-2">Why same-day specialist access changes outcomes</h3>
+        <p class="lead-copy">A look at three years of internal data across 120 partner clinics: what happens to recovery timelines when the wait for a specialist drops from three weeks to three hours.</p>
+        <div class="blog-meta mb-3">June 18, 2026 · 4 min read · By Dr. Ngozi Eze</div>
+        <a href="#" class="btn btn-primary-vitalis btn-sm">Read Article <i class="bi bi-arrow-right ms-1"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILTER + GRID ============ -->
+<section class="section bg-soft">
+  <div class="container">
+    <div class="d-flex flex-wrap gap-2 justify-content-center mb-5" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="telehealth">Telehealth</button>
+      <button class="filter-btn" data-filter="wellness">Wellness</button>
+      <button class="filter-btn" data-filter="mental-health">Mental Health</button>
+      <button class="filter-btn" data-filter="diagnostics">Diagnostics</button>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" data-category="wellness" data-aos="fade-up">
+        <div class="blog-card">
+          <div class="blog-thumb"><svg viewBox="0 0 400 200"><circle cx="320" cy="60" r="90" fill="rgba(255,255,255,.1)"/></svg></div>
+          <div class="blog-body">
+            <span class="blog-tag">Wellness</span>
+            <h5>Building a corporate wellness program people actually use</h5>
+            <div class="blog-meta">June 4, 2026 · 6 min read</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-category="mental-health" data-aos="fade-up" data-aos-delay="100">
+        <div class="blog-card">
+          <div class="blog-thumb"><svg viewBox="0 0 400 200"><rect width="400" height="200" fill="rgba(255,255,255,.08)"/><path d="M0,100 L400,100" stroke="rgba(255,255,255,.3)" stroke-width="6"/></svg></div>
+          <div class="blog-body">
+            <span class="blog-tag">Mental Health</span>
+            <h5>Integrated care: therapy and primary medicine, together</h5>
+            <div class="blog-meta">May 22, 2026 · 5 min read</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-category="diagnostics" data-aos="fade-up" data-aos-delay="200">
+        <div class="blog-card">
+          <div class="blog-thumb"><svg viewBox="0 0 400 200"><path d="M0,50 L400,50 M0,100 L400,100 M0,150 L400,150" stroke="rgba(255,255,255,.2)" stroke-width="3"/></svg></div>
+          <div class="blog-body">
+            <span class="blog-tag">Diagnostics</span>
+            <h5>Same-day labs: the logistics behind the promise</h5>
+            <div class="blog-meta">May 10, 2026 · 7 min read</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-category="telehealth" data-aos="fade-up">
+        <div class="blog-card">
+          <div class="blog-thumb"><svg viewBox="0 0 400 200"><path d="M0,150 C80,80 140,180 220,110 C280,60 340,140 400,90 L400,200 L0,200 Z" fill="rgba(255,255,255,.12)"/></svg></div>
+          <div class="blog-body">
+            <span class="blog-tag">Telehealth</span>
+            <h5>Designing a video visit that doesn't feel clinical</h5>
+            <div class="blog-meta">April 29, 2026 · 3 min read</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-category="wellness" data-aos="fade-up" data-aos-delay="100">
+        <div class="blog-card">
+          <div class="blog-thumb"><svg viewBox="0 0 400 200"><polygon points="0,200 100,60 200,160 300,40 400,120 400,200" fill="rgba(255,255,255,.1)"/></svg></div>
+          <div class="blog-body">
+            <span class="blog-tag">Wellness</span>
+            <h5>The five habits our longest-retained patients share</h5>
+            <div class="blog-meta">April 15, 2026 · 4 min read</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-category="mental-health" data-aos="fade-up" data-aos-delay="200">
+        <div class="blog-card">
+          <div class="blog-thumb"><svg viewBox="0 0 400 200"><circle cx="80" cy="150" r="60" fill="rgba(255,255,255,.1)"/><circle cx="180" cy="80" r="40" fill="rgba(255,255,255,.08)"/></svg></div>
+          <div class="blog-body">
+            <span class="blog-tag">Mental Health</span>
+            <h5>Recognising burnout before it becomes a crisis</h5>
+            <div class="blog-meta">March 30, 2026 · 5 min read</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5" data-aos="fade-up">
+      <button class="btn btn-outline-vitalis">Load More Articles</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER CTA ============ -->
+<section class="section pt-0">
+  <div class="container">
+    <div class="cta-banner text-center" data-aos="zoom-in">
+      <span class="hero-blob b1"></span>
+      <span class="hero-blob b2"></span>
+      <div class="position-relative" style="z-index:2;">
+        <h2 style="color:var(--white);">Get our best insights monthly</h2>
+        <p class="mx-auto" style="max-width:480px; color:rgba(255,255,255,.8);">One email a month. Real research, no fluff.</p>
+        <form class="newsletter-form d-flex justify-content-center mt-3" style="max-width:420px; margin:0 auto;">
+          <input type="email" required placeholder="Your email address" class="form-control footer-input" style="color:var(--ink); background:rgba(255,255,255,.9);">
+          <button class="btn btn-gold" style="border-radius:0 999px 999px 0 !important;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-vitalis">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="brand-mark mb-3 d-inline-flex" href="index.html">
+          <span class="brand-glyph"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12h4l2-7 4 14 2-7h6" stroke="#FAF7F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          Vitalis
+        </a>
+        <p style="max-width:320px;">Premium healthcare infrastructure for clinics and the patients they serve.</p>
+        <div class="d-flex gap-2 mt-3">
+          <a href="#" class="social-dot"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-dot"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-dot"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-dot"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Company</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Services</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a href="#">Telehealth</a></li>
+          <li><a href="#">Diagnostics</a></li>
+          <li><a href="#">Care Coordination</a></li>
+          <li><a href="#">Mental Health</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6>Stay in the loop</h6>
+        <p style="font-size:.9rem;">Monthly notes on modern healthcare — no spam.</p>
+        <form class="newsletter-form d-flex">
+          <input type="email" required placeholder="Your email" class="form-control footer-input">
+          <button class="btn btn-gold" style="border-radius:0 999px 999px 0 !important;"><i class="bi bi-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+      <span>© 2026 Vitalis Health Partners. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
